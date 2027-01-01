@@ -23,28 +23,32 @@ h1 {
 
 /* Base link state */
 a {
-  color: #082f49;
-  text-decoration: underline;
-  text-underline-offset: 3px;
-  font-weight: 700;
-  transition: color 0.15s ease;
+  color: #38bdf8;
+  background-color: #0f172a;
+  padding: 0.15rem 0.45rem;
+  border-radius: 4px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background-color 0.15s ease, color 0.15s ease;
 }
 
 /* Visited links */
 a:visited {
-  color: #3b0764;
+  color: #c084fc;
 }
 
 /* Hover and keyboard focus */
 a:hover,
 a:focus-visible {
-  color: #ffffff;
-  text-decoration-thickness: 2px;
+  color: #0f172a;
+  background-color: #38bdf8;
+  text-decoration: none;
 }
 
 /* Moment of click/tap */
 a:active {
-  color: #fde047;
+  background-color: #fde047;
+  color: #0f172a;
 }
 
 
