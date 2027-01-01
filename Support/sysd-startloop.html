@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SysD services "startlooping" - CookieOS Support Center</title>
+    <style>
+        body {
+            background-color: azure;
+            font-family: 'Courier New', Courier, monospace;
+        }
+    </style>
+</head>
+<body>
+    <h2>SysD services keep "startlooping". What do I do?</h2>
+
+    <p>
+        When booting CookieOS 11, you may encounter a problem where
+        SysD services repeatedly stop and restart.<br>
+        <br>
+        This behavior is known as "startlooping".<br>
+        <br>
+        It means SysD is repeatedly attempting to restart a service
+        that has exited or failed.<br>
+        <br>
+        There are several possible causes, including:<br>
+        - A service program exiting unexpectedly.<br>
+        - An incorrect ExecStart command.<br>
+        - Missing executable files or dependencies.<br>
+        - A service configured with Restart=always.<br>
+        - A service repeatedly failing during initialization.<br>
+        <br>
+        <b>What should I do?</b><br>
+        <br>
+        Check the affected service's configuration in
+        /etc/sysd.d/services.<br>
+        <br>
+        Verify that its ExecStart command points to a valid executable
+        and that the required files are present.<br>
+        <br>
+        If the service is configured with Restart=always, consider
+        whether it should restart after every exit.<br>
+        <br>
+        This issue is related to SysD's userspace service management,
+        not necessarily the Linux kernel.
+    </p>
+
+    <a href="index.html">Back</a>
+</body>
+</html>
