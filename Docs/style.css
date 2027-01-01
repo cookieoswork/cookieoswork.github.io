@@ -1,0 +1,77 @@
+/* Body */
+body {
+    background-color: cadetblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* h1 */
+
+h1 {
+    color: #f8fafc;
+    background-color: rgb(222, 128, 60);
+    font-family: system-ui, sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-align: left;
+    margin-block: 0.67em;
+    padding: 0.25 0.5rem;
+}
+
+/* Base link state */
+a {
+  color: #38bdf8;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.15s ease;
+}
+
+/* Visited links */
+a:visited {
+  color: #a78bfa;
+}
+
+/* Hover and keyboard focus */
+a:hover,
+a:focus-visible {
+  color: #7dd3fc;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* Moment of click/tap */
+a:active {
+  color: #0284c7;
+}
+
+
+/* Buttons */
+button {
+  background-color: #38bdf8;
+  color: #0f172a;
+  font: inherit;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.15s ease;
+}
+
+button:hover {
+  background-color: #7dd3fc;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+
+/* images */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
